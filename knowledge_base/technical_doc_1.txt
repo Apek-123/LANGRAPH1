@@ -1,0 +1,7 @@
+Router Troubleshooting Guide:
+If your router lights are flashing red, it indicates a loss of internet connection. 
+To resolve this:
+1. Unplug the router from the power source.
+2. Wait for 30 seconds.
+3. Plug it back in and wait for the lights to stabilize.
+If the issue persists, press and hold the reset button for 10 seconds to factory reset the router.

@@ -1,0 +1,6 @@
+Application Crash Fix:
+If the application crashes on startup or you need to clear the cache:
+1. Navigate to the AppData directory on your computer.
+2. Find the folder named 'MyApp'.
+3. Delete the 'Cache' folder inside it.
+4. Restart the application.

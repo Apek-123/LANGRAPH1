@@ -1,0 +1,6 @@
+Email Outlook Sync Errors:
+If your Outlook is not receiving new emails:
+1. Check the bottom status bar for 'Disconnected' or 'Working Offline'. Click the 'Send/Receive' tab and toggle 'Work Offline' to reconnect.
+2. If folders are out of sync, right-click the 'Inbox' folder, select 'Properties', go to 'Clear Offline Items', and then click 'Update Folder' in the ribbon.
+3. For 'Password Needed' prompts that won't go away, close Outlook and delete the 'MicrosoftOffice16' folder in the Windows Credential Manager.
+4. Repair the Outlook Profile: File > Account Settings > Account Settings > Select Email > Repair.

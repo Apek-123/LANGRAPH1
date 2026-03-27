@@ -1,0 +1,7 @@
+VPN Connection Issues:
+If you are unable to connect to the corporate VPN:
+1. Check your internet connection first.
+2. Ensure the GlobalProtect or Cisco AnyConnect client is updated to the latest version.
+3. Try switching from 'Automatic' gateway to 'US-East-Portal'.
+4. If you receive a 'Challenge-Response' error, re-sync your MFA token in the Okta Verify app.
+5. Restart the 'Routing and Remote Access' service in Windows Services if the problem persists.

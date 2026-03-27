@@ -1,0 +1,7 @@
+Printer Offline Troubleshooting:
+If your office printer shows as 'Offline' in Windows:
+1. Power cycle the printer by turning it off and on.
+2. Check the printer's IP address on its built-in screen.
+3. Open 'Devices and Printers' on your PC, right-click the printer, and select 'See what's printing'.
+4. Go to 'Printer' menu and ensure 'Use Printer Offline' is UNCHECKED.
+5. If it still fails, go to the 'Ports' tab in Printer Properties and ensure the IP address matches the one on the printer screen.

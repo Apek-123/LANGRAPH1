@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain-google-genai
+faiss-cpu
+sentence-transformers
+langchain-community
+langchain-huggingface
+python-dotenv
